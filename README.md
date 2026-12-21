@@ -15,7 +15,7 @@
 
 ## 🌟 About Me
 
-💻 Passionate about **.NET Backend Development** using **C# and ASP.NET Core Web API**.
+💻 Passionate about **Software Development** using **C# and ASP.NET Core Web API**.
 
 🚀 Skilled in building backend applications with **Clean Architecture**, **OOP principles**, and maintainable, scalable code.
 
