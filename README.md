@@ -23,7 +23,7 @@
 
 🛠️ Familiar with **GitHub** and **Azure DevOps** for version control, collaboration, and CI/CD workflows.
 
-🌐 Have a strong foundation in **HTML, CSS, and JavaScript** to understand and integrate frontend requirements with backend services.
+🌐 Have a strong foundation in **HTML, CSS, and TypeScript** to understand and integrate frontend requirements with backend services.
 
 🌱 Constantly learning and improving my skills in **.NET, backend development, software architecture, and modern development practices**.
 
